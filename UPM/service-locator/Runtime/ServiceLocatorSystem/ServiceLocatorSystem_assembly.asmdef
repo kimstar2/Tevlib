@@ -1,0 +1,17 @@
+{
+  "name": "ServiceLocatorSystem_assembly",
+  "rootNamespace": "",
+  "references": [
+    "SoundSystem_assembly",
+    "UniTask"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

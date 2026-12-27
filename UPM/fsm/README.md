@@ -1,0 +1,9 @@
+# Tevlib FSM 0.1.1
+
+Install as a modular UPM tarball. Do not install alongside Tevlib Full.
+
+## Dependencies
+
+- com.tevlib.hashdata 0.1.1
+
+See the repository README for Git URL installation and prerequisites.

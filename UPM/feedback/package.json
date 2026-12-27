@@ -1,0 +1,17 @@
+{
+  "name": "com.tevlib.feedback",
+  "version": "0.1.1",
+  "displayName": "Tevlib Feedback System",
+  "description": "Tevlib module: Tevlib Feedback System",
+  "unity": "6000.7",
+  "dependencies": {
+    "com.tevlib.sound": "0.1.1",
+    "com.tevlib.service-locator": "0.1.1",
+    "com.unity.cinemachine": "6.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kimstar2/Tevlib.git",
+    "directory": "UPM/feedback"
+  }
+}

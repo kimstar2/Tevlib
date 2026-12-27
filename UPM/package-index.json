@@ -1,0 +1,134 @@
+{
+  "version": "0.1.1",
+  "gitTag": "v0.1.1",
+  "uniTaskGit": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask#bb18bb4a2cf4ecd48514823b6a9b29a1574e9b72",
+  "packages": [
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/full#v0.1.1",
+      "key": "full",
+      "displayName": "Tevlib (Full)",
+      "name": "com.tevlib.core",
+      "dependencies": {
+        "com.cysharp.unitask": "2.5.12",
+        "com.unity.ugui": "2.7.0",
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.animation": "1.0.0",
+        "com.unity.modules.particlesystem": "1.0.0",
+        "com.unity.modules.tilemap": "1.0.0",
+        "com.unity.cinemachine": "6.7.0"
+      },
+      "version": "0.1.1"
+    },
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/corelib#v0.1.1",
+      "key": "corelib",
+      "displayName": "Tevlib Core",
+      "name": "com.tevlib.corelib",
+      "dependencies": {},
+      "version": "0.1.1"
+    },
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/utility#v0.1.1",
+      "key": "utility",
+      "displayName": "Tevlib Utility",
+      "name": "com.tevlib.utility",
+      "dependencies": {},
+      "version": "0.1.1"
+    },
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/hashdata#v0.1.1",
+      "key": "hashdata",
+      "displayName": "Tevlib Hash Data",
+      "name": "com.tevlib.hashdata",
+      "dependencies": {
+        "com.unity.modules.animation": "1.0.0"
+      },
+      "version": "0.1.1"
+    },
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/module#v0.1.1",
+      "key": "module",
+      "displayName": "Tevlib Module System",
+      "name": "com.tevlib.module",
+      "dependencies": {},
+      "version": "0.1.1"
+    },
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/sound#v0.1.1",
+      "key": "sound",
+      "displayName": "Tevlib Sound System",
+      "name": "com.tevlib.sound",
+      "dependencies": {
+        "com.cysharp.unitask": "2.5.12",
+        "com.unity.modules.audio": "1.0.0"
+      },
+      "version": "0.1.1"
+    },
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/service-locator#v0.1.1",
+      "key": "service-locator",
+      "displayName": "Tevlib Service Locator",
+      "name": "com.tevlib.service-locator",
+      "dependencies": {
+        "com.tevlib.sound": "0.1.1",
+        "com.cysharp.unitask": "2.5.12"
+      },
+      "version": "0.1.1"
+    },
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/feedback#v0.1.1",
+      "key": "feedback",
+      "displayName": "Tevlib Feedback System",
+      "name": "com.tevlib.feedback",
+      "dependencies": {
+        "com.tevlib.sound": "0.1.1",
+        "com.tevlib.service-locator": "0.1.1",
+        "com.unity.cinemachine": "6.7.0"
+      },
+      "version": "0.1.1"
+    },
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/fsm#v0.1.1",
+      "key": "fsm",
+      "displayName": "Tevlib FSM",
+      "name": "com.tevlib.fsm",
+      "dependencies": {
+        "com.tevlib.hashdata": "0.1.1"
+      },
+      "version": "0.1.1"
+    },
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/polynavmesh#v0.1.1",
+      "key": "polynavmesh",
+      "displayName": "Tevlib Poly NavMesh",
+      "name": "com.tevlib.polynavmesh",
+      "dependencies": {
+        "com.tevlib.corelib": "0.1.1",
+        "com.cysharp.unitask": "2.5.12",
+        "com.unity.modules.tilemap": "1.0.0"
+      },
+      "version": "0.1.1"
+    },
+    {
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/tileastar#v0.1.1",
+      "key": "tileastar",
+      "displayName": "Tevlib Tile Astar",
+      "name": "com.tevlib.tileastar",
+      "dependencies": {
+        "com.tevlib.corelib": "0.1.1",
+        "com.tevlib.utility": "0.1.1",
+        "com.cysharp.unitask": "2.5.12",
+        "com.unity.modules.tilemap": "1.0.0"
+      },
+      "version": "0.1.1"
+    },
+    {
+      "key": "installer",
+      "name": "com.tevlib.installer",
+      "version": "0.1.1",
+      "displayName": "Tevlib Installer",
+      "git": "https://github.com/kimstar2/Tevlib.git?path=/UPM/installer#v0.1.1",
+      "dependencies": {}
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "com.tevlib.installer",
+  "version": "0.1.1",
+  "displayName": "Tevlib Installer",
+  "description": "Install Tevlib packages and their Git dependencies directly from one UPM window.",
+  "unity": "6000.7",
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kimstar2/Tevlib.git",
+    "directory": "UPM/installer"
+  }
+}

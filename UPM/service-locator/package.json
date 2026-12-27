@@ -1,0 +1,16 @@
+{
+  "name": "com.tevlib.service-locator",
+  "version": "0.1.1",
+  "displayName": "Tevlib Service Locator",
+  "description": "Tevlib module: Tevlib Service Locator",
+  "unity": "6000.7",
+  "dependencies": {
+    "com.tevlib.sound": "0.1.1",
+    "com.cysharp.unitask": "2.5.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kimstar2/Tevlib.git",
+    "directory": "UPM/service-locator"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "com.tevlib.hashdata",
+  "version": "0.1.1",
+  "displayName": "Tevlib Hash Data",
+  "description": "Tevlib module: Tevlib Hash Data",
+  "unity": "6000.7",
+  "dependencies": {
+    "com.unity.modules.animation": "1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kimstar2/Tevlib.git",
+    "directory": "UPM/hashdata"
+  }
+}

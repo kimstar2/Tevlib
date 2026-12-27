@@ -1,0 +1,13 @@
+{
+  "name": "com.tevlib.corelib",
+  "version": "0.1.1",
+  "displayName": "Tevlib Core",
+  "description": "Tevlib module: Tevlib Core",
+  "unity": "6000.7",
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kimstar2/Tevlib.git",
+    "directory": "UPM/corelib"
+  }
+}

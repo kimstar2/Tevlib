@@ -1,0 +1,18 @@
+{
+  "name": "Tevlib.TileAstar",
+  "rootNamespace": "",
+  "references": [
+    "Tevlib.Core",
+    "Tevlib.Utility",
+    "UniTask"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

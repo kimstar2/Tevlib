@@ -1,0 +1,17 @@
+{
+  "name": "com.tevlib.polynavmesh",
+  "version": "0.1.1",
+  "displayName": "Tevlib Poly NavMesh",
+  "description": "Tevlib module: Tevlib Poly NavMesh",
+  "unity": "6000.7",
+  "dependencies": {
+    "com.tevlib.corelib": "0.1.1",
+    "com.cysharp.unitask": "2.5.12",
+    "com.unity.modules.tilemap": "1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kimstar2/Tevlib.git",
+    "directory": "UPM/polynavmesh"
+  }
+}
