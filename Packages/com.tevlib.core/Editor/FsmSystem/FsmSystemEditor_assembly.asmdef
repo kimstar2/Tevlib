@@ -1,0 +1,19 @@
+{
+  "name": "FsmSystemEditor_assembly",
+  "rootNamespace": "",
+  "references": [
+    "FsmRuntime_assembly",
+    "HashDataSystem_assembly"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

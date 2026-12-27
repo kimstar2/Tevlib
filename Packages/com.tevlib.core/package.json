@@ -1,0 +1,23 @@
+{
+  "name": "com.tevlib.core",
+  "version": "0.1.0",
+  "displayName": "Tevlib",
+  "description": "Reusable Unity framework and optional integration modules.",
+  "unity": "6000.7",
+  "dependencies": {
+    "com.cysharp.unitask": "2.5.12",
+    "com.unity.ugui": "2.7.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.particlesystem": "1.0.0",
+    "com.unity.modules.tilemap": "1.0.0",
+    "com.unity.cinemachine": "6.7.0"
+  },
+  "samples": [
+    {
+      "path": "Samples~/RandomTweenSteps",
+      "displayName": "Random Tween Steps",
+      "description": "Reusable tween presets. Requires the optional DOTween integration."
+    }
+  ]
+}

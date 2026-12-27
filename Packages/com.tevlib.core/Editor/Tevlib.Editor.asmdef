@@ -1,0 +1,19 @@
+{
+  "name": "Tevlib.Editor",
+  "rootNamespace": "",
+  "references": [
+    "Tevlib.Core",
+    "PropertyAttribute_assembly"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
