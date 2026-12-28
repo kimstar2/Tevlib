@@ -24,7 +24,7 @@ Full과 Modules는 동일한 어셈블리와 에셋을 제공하므로 동시에
 https://github.com/kimstar2/Tevlib.git?path=/UPM/<key>#v0.1.1
 ```
 
-| 기능 | key | 선행 Git 패키지 |
+| 기능 | key | 필요 패키지 |
 |---|---|---|
 | 전체 | full | UniTask |
 | Core | corelib | 없음 |
