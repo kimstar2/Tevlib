@@ -11,7 +11,7 @@ namespace Tevlib.Installer
 {
     public sealed class TevlibInstallerWindow : EditorWindow
     {
-        private const string ReleaseVersion = "0.1.1";
+        private const string ReleaseVersion = "0.1.2";
         private const string BaseUrl = "https://github.com/kimstar2/Tevlib.git?path=/UPM/";
         private const string Revision = "#v" + ReleaseVersion;
         private const string UniTaskUrl = "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask#bb18bb4a2cf4ecd48514823b6a9b29a1574e9b72";

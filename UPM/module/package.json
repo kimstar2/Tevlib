@@ -1,6 +1,6 @@
 {
   "name": "com.tevlib.module",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "displayName": "Tevlib Module System",
   "description": "Tevlib module: Tevlib Module System",
   "unity": "6000.7",

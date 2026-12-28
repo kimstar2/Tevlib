@@ -1,11 +1,11 @@
 {
   "name": "com.tevlib.service-locator",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "displayName": "Tevlib Service Locator",
   "description": "Tevlib module: Tevlib Service Locator",
   "unity": "6000.7",
   "dependencies": {
-    "com.tevlib.sound": "0.1.1",
+    "com.tevlib.sound": "0.1.2",
     "com.cysharp.unitask": "2.5.12"
   },
   "repository": {

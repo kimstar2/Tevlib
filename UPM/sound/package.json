@@ -1,6 +1,6 @@
 {
   "name": "com.tevlib.sound",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "displayName": "Tevlib Sound System",
   "description": "Tevlib module: Tevlib Sound System",
   "unity": "6000.7",

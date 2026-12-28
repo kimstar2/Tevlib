@@ -1,11 +1,11 @@
 {
   "name": "com.tevlib.fsm",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "displayName": "Tevlib FSM",
   "description": "Tevlib module: Tevlib FSM",
   "unity": "6000.7",
   "dependencies": {
-    "com.tevlib.hashdata": "0.1.1"
+    "com.tevlib.hashdata": "0.1.2"
   },
   "repository": {
     "type": "git",

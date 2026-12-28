@@ -1,4 +1,4 @@
-# Tevlib Core 0.1.1
+# Tevlib Core 0.1.2
 
 Install as a modular UPM tarball. Do not install alongside Tevlib Full.
 

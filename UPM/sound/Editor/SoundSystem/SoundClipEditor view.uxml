@@ -1,7 +1,7 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
     <Style src="project://database/Packages/com.tevlib.sound/Editor/SoundSystem/SoundClipEditor%20Style.uss?fileID=7433441132597879392&amp;guid=091779482b5a05b4f83575631fd01722&amp;type=3#SoundClipEditor Style"/>
     <ui:VisualElement name="container">
-        <uie:PropertyField binding-path="audioType" label="audio Type" name="audio-type-field" data-source-type="DevLib.SoundSystem.Runtime.AudioType, SoundSystem_assembly"/>
+        <uie:PropertyField binding-path="audioType" label="Audio Type" name="audio-type-field"/>
         <uie:PropertyField name="clip-field" binding-path="clip" label="Audio Clip"/>
         <uie:PropertyField name="is-loop-field" binding-path="isLoop"/>
         <uie:PropertyField name="random-pitch-field" binding-path="randomizePitch" label="Random pitch"/>

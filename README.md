@@ -7,7 +7,7 @@ Unity 6.7용 기능별 UPM 라이브러리입니다. Git URL로 설치할 수 �
 Unity Package Manager의 `+ > Install package from git URL`에 아래 주소를 입력하세요.
 
 ```text
-https://github.com/kimstar2/Tevlib.git?path=/UPM/installer#v0.1.1
+https://github.com/kimstar2/Tevlib.git?path=/UPM/installer#v0.1.2
 ```
 
 Unity 메뉴 `Tools > Tevlib > Install Packages`에서 **Full** 또는 **Modules**를 고르고 설치 버튼을 누르면 선택한 패키지, 필요한 Tevlib 모듈 및 UniTask(미설치 시)의 Git URL이 함께 등록됩니다. Cinemachine 등 Unity Registry 패키지는 UPM이 해결합니다. 설치 도구는 Editor 전용이며 기존 패키지를 자동 제거하지 않습니다.
@@ -21,7 +21,7 @@ Full과 Modules는 동일한 어셈블리와 에셋을 제공하므로 동시에
 기본 URL:
 
 ```text
-https://github.com/kimstar2/Tevlib.git?path=/UPM/<key>#v0.1.1
+https://github.com/kimstar2/Tevlib.git?path=/UPM/<key>#v0.1.2
 ```
 
 | 기능 | key | 필요 패키지 |
@@ -47,7 +47,7 @@ https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask#b
 예를 들어 Core는 아래 주소 하나로 설치할 수 있습니다.
 
 ```text
-https://github.com/kimstar2/Tevlib.git?path=/UPM/corelib#v0.1.1
+https://github.com/kimstar2/Tevlib.git?path=/UPM/corelib#v0.1.2
 ```
 
 ## 개발과 배포
@@ -61,3 +61,5 @@ https://github.com/kimstar2/Tevlib.git?path=/UPM/corelib#v0.1.1
 UPM 경로는 Unity가 자동으로 개발 프로젝트에 가져오는 `Packages/`와 `Assets/` 밖에 두었습니다. 원본 개발 코드를 변경했을 때는 다음 배포 전 UPM 배포용 스냅샷도 갱신해야 합니다.
 
 v0.1.1은 기존 v0.1.0 릴리스의 런타임/Inspector 동작을 유지하고 Git 설치 경로와 설치 도구를 추가한 배포 버전입니다. 실제 새 프로젝트에서의 Git 설치는 별도 검증이 필요합니다.
+
+v0.1.2: SoundClipSO Inspector의 UXML에 남아 있던 잘못된 DevLib 타입 정보를 제거했습니다. 기존 v0.1.1 Git 설치에서 Tevlib URL의 태그를 v0.1.2로 갱신하면 됩니다.

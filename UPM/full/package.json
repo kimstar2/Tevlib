@@ -1,6 +1,6 @@
 {
   "name": "com.tevlib.core",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "displayName": "Tevlib (Full)",
   "description": "Complete Tevlib framework for Unity 6.7.",
   "unity": "6000.7",

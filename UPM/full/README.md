@@ -1,4 +1,4 @@
-# Tevlib Full 0.1.1
+# Tevlib Full 0.1.2
 
 Complete framework snapshot. Unity 6000.7 or newer. Install this package instead of modular packages (not together).
 
